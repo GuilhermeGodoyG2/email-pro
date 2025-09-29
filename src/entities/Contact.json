@@ -1,0 +1,52 @@
+{
+  "name": "Contact",
+  "type": "object",
+  "properties": {
+    "email": {
+      "type": "string",
+      "format": "email",
+      "description": "Endereço de email do contato"
+    },
+    "first_name": {
+      "type": "string",
+      "description": "Primeiro nome"
+    },
+    "last_name": {
+      "type": "string",
+      "description": "Sobrenome"
+    },
+    "company": {
+      "type": "string",
+      "description": "Empresa"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Telefone"
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tags para segmentação"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "active",
+        "inactive",
+        "unsubscribed"
+      ],
+      "default": "active",
+      "description": "Status do contato"
+    },
+    "custom_fields": {
+      "type": "object",
+      "description": "Campos personalizados"
+    }
+  },
+  "required": [
+    "email",
+    "first_name"
+  ]
+}

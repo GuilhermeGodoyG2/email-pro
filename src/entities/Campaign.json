@@ -1,0 +1,77 @@
+{
+  "name": "Campaign",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Nome da campanha"
+    },
+    "subject": {
+      "type": "string",
+      "description": "Assunto do email"
+    },
+    "content": {
+      "type": "string",
+      "description": "Conteúdo HTML do email"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "draft",
+        "scheduled",
+        "sent",
+        "cancelled"
+      ],
+      "default": "draft",
+      "description": "Status da campanha"
+    },
+    "scheduled_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Data e hora agendadas para envio"
+    },
+    "target_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Tags dos contatos alvo"
+    },
+    "image_attachments": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "URLs das imagens anexadas"
+    },
+    "total_recipients": {
+      "type": "number",
+      "description": "Total de destinatários"
+    },
+    "sent_count": {
+      "type": "number",
+      "default": 0,
+      "description": "Emails enviados"
+    },
+    "delivered_count": {
+      "type": "number",
+      "default": 0,
+      "description": "Emails entregues"
+    },
+    "opened_count": {
+      "type": "number",
+      "default": 0,
+      "description": "Emails abertos"
+    },
+    "clicked_count": {
+      "type": "number",
+      "default": 0,
+      "description": "Links clicados"
+    }
+  },
+  "required": [
+    "name",
+    "subject",
+    "content"
+  ]
+}

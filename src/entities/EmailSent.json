@@ -1,0 +1,51 @@
+{
+  "name": "EmailSent",
+  "type": "object",
+  "properties": {
+    "campaign_id": {
+      "type": "string",
+      "description": "ID da campanha"
+    },
+    "contact_id": {
+      "type": "string",
+      "description": "ID do contato"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "sent",
+        "delivered",
+        "opened",
+        "clicked",
+        "bounced",
+        "complained"
+      ],
+      "default": "sent",
+      "description": "Status do email"
+    },
+    "sent_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Data de envio"
+    },
+    "delivered_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Data de entrega"
+    },
+    "opened_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Data de abertura"
+    },
+    "clicked_date": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Data do clique"
+    }
+  },
+  "required": [
+    "campaign_id",
+    "contact_id"
+  ]
+}
