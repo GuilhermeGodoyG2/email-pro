@@ -101,8 +101,8 @@ Este projeto está sob a licença ISC.
 
 ## 👨‍💻 Autor
 
-**Gustavo Cerqueira**
-- Level Marketing
+**Guilherme Godoy**
+- Programador
 
 ---
 

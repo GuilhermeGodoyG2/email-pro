@@ -115,11 +115,11 @@ export default function Layout({ children, currentPageName }) {
           <SidebarFooter className="border-t border-slate-200/60 p-6">
             <div className="flex items-center gap-4">
               <div className="w-10 h-10 bg-gradient-to-r from-slate-400 to-slate-500 rounded-full flex items-center justify-center">
-                <span className="text-white font-semibold text-sm">GC</span>
+                <span className="text-white font-semibold text-sm">GG</span>
               </div>
               <div className="flex-1 min-w-0">
-                <p className="font-semibold text-slate-900 text-sm truncate">Gustavo Cerqueira</p>
-                <p className="text-xs text-slate-500 truncate">Level Marketing</p>
+                <p className="font-semibold text-slate-900 text-sm truncate">Guilherme Godoy</p>
+                <p className="text-xs text-slate-500 truncate">G2 Full Stack</p>
               </div>
             </div>
           </SidebarFooter>
